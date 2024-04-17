@@ -1,4 +1,5 @@
 # Unknown Image Recognition
+![](https://github.com/SanJoao/Unknown-Image-Recognition/blob/main/Wiki-Images/Unknown%20Image%20Recognition.jpg)
 
 Welcome to the Unknown Image Recognition project wiki! This project explores the challenge of out-of-distribution (OOD) detection in machine learning, focusing on the ability of models to identify and handle unseen, unknown, or out-of-sample data.
 
