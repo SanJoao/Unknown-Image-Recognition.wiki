@@ -15,15 +15,13 @@ All images from these additional sources were labeled as 'unknown'. I then train
 The experiment yielded promising results: the modified CNN classified 99% of the non-MNIST images as 'unknown'. This initial success led me to ponder the broader implications and potential simplicity of this approach in handling OOD data.
 
 ### Deepening Understanding: Insights from Sharon Yixuan Li's Tutorial
-Motivated by these results, I sought to deepen my understanding of OOD detection. I found a comprehensive resource in a tutorial by Sharon Yixuan Li from the ICCV 2023 conference, which discussed the current landscape of OOD detection in deep learning.
+Motivated by these results, I sought to deepen my understanding of OOD detection. I found a comprehensive resource in a [tutorial](https://www.youtube.com/watch?v=hgLC9_9ZCJI&ab_channel=AndreiBursuc) by Sharon Yixuan Li from the ICCV 2023 conference, which discussed the current landscape of OOD detection in deep learning.
 
 #### Key Takeaways:
 - **Data Requirement**: One significant challenge highlighted was the extensive data requirement to effectively train models to recognize 'unknown'. This raised questions about the scalability of my initial approach.
 - **Methodological Diversity**: The tutorial introduced various methods employed in the field, such as Energy-Based OOD detection and modifications in training algorithms to better adapt models for OOD scenarios.
 
 This deeper insight helped me realize the complexities involved in effectively implementing OOD detection systems and prompted further experimentation.
-
-[Watch the tutorial here](https://www.youtube.com/watch?v=hgLC9_9ZCJI&ab_channel=AndreiBursuc)
 
 ### Reflecting on Challenges and Moving Forward
 This learning phase underscored several challenges:
